@@ -1,0 +1,394 @@
+/* portafolio de adrien johan - css */
+/* colores: negro, amarillo claro, azul claro */
+/* fuente: Raleway */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --negro: #222;
+    --amarillo: #fce588;
+    --azul: #8ec5fc;
+    --fondo: #eaeaea;
+    --blanco: #fff;
+    --gris: #666;
+    --borde: #d0d0d0;
+}
+
+body {
+    background: var(--fondo);
+    color: var(--negro);
+    font-family: 'Raleway', sans-serif;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.contenedor-global {
+    max-width: 1050px;
+    margin: 30px auto;
+    padding: 0 15px;
+}
+
+.tarjeta-principal {
+    background: var(--blanco);
+    border: 2px solid var(--negro);
+    border-radius: 10px;
+    display: flex;
+    min-height: 80vh;
+    overflow: hidden;
+}
+
+/* LADO IZQUIERDO */
+.barra-lateral {
+    width: 260px;
+    border-right: 2px solid var(--negro);
+    padding: 35px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background: var(--amarillo);
+}
+
+.foto-perfil {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--negro);
+    margin-bottom: 15px;
+    transition: transform 0.3s;
+}
+
+.foto-perfil:hover {
+    transform: scale(1.08);
+}
+
+.nombre {
+    font-family: 'Raleway', sans-serif;
+    font-size: 1.4rem;
+    color: var(--negro);
+    margin-bottom: 3px;
+    line-height: 1.2;
+}
+
+.rol {
+    color: var(--gris);
+    font-size: 0.8rem;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.botones-contacto {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+}
+
+.btn {
+    display: block;
+    padding: 8px;
+    border: 2px solid var(--negro);
+    border-radius: 8px;
+    font-family: 'Raleway', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--negro);
+    background: var(--blanco);
+    transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+}
+
+.btn:hover {
+    background: var(--azul);
+    transform: translateY(-3px);
+    box-shadow: 0 3px 0 var(--negro);
+}
+
+.btn-cv {
+    background: var(--negro);
+    color: var(--blanco);
+    margin-top: 6px;
+}
+
+.btn-cv:hover {
+    background: var(--azul);
+    color: var(--negro);
+}
+
+/* LADO DERECHO */
+.contenido-derecha {
+    flex: 1;
+    padding: 35px 30px;
+}
+
+.seccion {
+    margin-bottom: 30px;
+}
+
+.seccion:last-child {
+    margin-bottom: 0;
+}
+
+.seccion h2 {
+    font-family: 'Raleway', sans-serif;
+    font-size: 1.5rem;
+    color: var(--negro);
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.marca-titulo {
+    display: inline-block;
+    width: 5px;
+    height: 20px;
+    background: var(--azul);
+    border-radius: 2px;
+}
+
+.seccion > p {
+    color: var(--gris);
+    font-size: 0.9rem;
+}
+
+/* FORMACIÓN */
+.contenedor-formacion {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.caja-formacion {
+    flex: 1 1 calc(33.333% - 12px);
+    background: var(--fondo);
+    border: none;
+    border-radius: 8px;
+    padding: 15px;
+    transition: transform 0.2s, background 0.2s;
+}
+
+.caja-formacion:hover {
+    transform: translateY(-3px);
+    background: var(--amarillo);
+}
+
+.caja-formacion h3 {
+    font-family: 'Raleway', sans-serif;
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: var(--negro);
+    margin-bottom: 5px;
+}
+
+.caja-formacion p {
+    font-size: 0.8rem;
+    color: var(--gris);
+    margin: 0;
+    line-height: 1.4;
+}
+
+/* EXPERIENCIA */
+.items-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.item {
+    padding: 15px;
+    background: var(--fondo);
+    border-radius: 8px;
+    transition: transform 0.2s, background 0.2s;
+}
+
+.item:hover {
+    transform: translateY(-3px);
+    background: var(--amarillo);
+}
+
+.item h3 {
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: var(--negro);
+    margin-bottom: 2px;
+}
+
+.item p {
+    font-size: 0.85rem;
+    color: var(--gris);
+}
+
+/* CONOCIMIENTOS */
+.contenedor-barras {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.barra-item {
+    flex: 1 1 calc(50% - 15px);
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 200px;
+}
+
+.barra-label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--negro);
+}
+
+.barra-fondo {
+    width: 100%;
+    height: 10px;
+    background: var(--fondo);
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.barra-relleno {
+    height: 100%;
+    border-radius: 5px;
+    transition: width 0.6s ease;
+}
+
+.barra-relleno.azul {
+    background: var(--azul);
+}
+
+.barra-relleno.amarillo {
+    background: var(--amarillo);
+}
+
+/* PROYECTOS */
+.contenedor-practicas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.card-practica {
+    flex: 1 1 calc(50% - 15px);
+    display: block;
+    background: var(--fondo);
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.2s, box-shadow 0.2s;
+    min-width: 250px;
+}
+
+.card-practica:hover {
+    transform: translateY(-3px);
+}
+
+.img-practica {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    display: block;
+    background: var(--blanco);
+}
+
+.card-practica-info {
+    padding: 12px 14px;
+}
+
+.card-practica-info h3 {
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: var(--negro);
+    margin-bottom: 3px;
+}
+
+.card-practica-info p {
+    font-size: 0.8rem;
+    color: var(--gris);
+}
+
+/* HABILIDADES */
+.etiquetas-habilidades {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.badge-hab {
+    background: var(--blanco);
+    color: var(--negro);
+    padding: 6px 16px;
+    border: 1.5px solid var(--negro);
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    transition: background 0.2s;
+}
+
+.badge-hab:hover {
+    background: var(--amarillo);
+}
+
+/* FOOTER */
+.pie-pagina {
+    background: var(--amarillo);
+    color: var(--negro);
+    border: 2px solid var(--negro);
+    margin-top: 15px;
+    padding: 15px 25px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.pie-pagina p {
+    font-size: 0.8rem;
+    margin: 0;
+}
+
+.enlaces-footer {
+    display: flex;
+    gap: 15px;
+}
+
+.enlaces-footer a {
+    color: var(--negro);
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+/* DISEÑO ADAPTATIVO */
+@media (max-width: 800px) {
+    .tarjeta-principal {
+        flex-direction: column;
+    }
+
+    .barra-lateral {
+        width: 100%;
+        border-right: none;
+        border-bottom: 2px solid var(--negro);
+    }
+
+    .caja-formacion,
+    .barra-item,
+    .card-practica {
+        flex: 1 1 100%;
+    }
+
+    .pie-pagina {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+}
